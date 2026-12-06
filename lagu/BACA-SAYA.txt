@@ -1,0 +1,12 @@
+Folder lagu
+===========
+Taruh lagu kamu di sini dengan nama persis:
+
+  lagu.mp3    -> Lagu 1
+  lagu2.mp3   -> Lagu 2
+
+File lagu.mp3 dan lagu2.mp3 yang ada sekarang hanya nada contoh sementara.
+Timpa dengan lagu asli kamu.
+
+Mau ganti nama file atau judul yang tampil?
+Buka intro.js, lalu ubah daftar LAGU di bagian paling atas.

@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dashboard – Yuko Engineers</title>
+<script>document.documentElement.classList.add('js');try{if(sessionStorage.getItem('yuko-lagu')===null){document.documentElement.classList.add('intro-aktif');window.__introAktif=true;}}catch(e){document.documentElement.classList.add('intro-aktif');window.__introAktif=true;}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Nunito:wght@600;700;800&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="progress" aria-hidden="true"></div>
+
+<div class="wrap">
+  <div class="app">
+
+    <!-- SIDEBAR -->
+    <aside class="side card c-yellow">
+      <div class="profil">
+        <img src="images/yuko.jpg" alt="Foto Yuko Engineers" width="62" height="62">
+        <div><b>Yuko Engineers</b><small>● Online</small></div>
+      </div>
+      <nav aria-label="Menu dashboard">
+        <a href="#ringkasan" class="aktif"><i></i>Ringkasan</a>
+        <a href="#bahasa"><i></i>Bahasa</a>
+        <a href="#proyek"><i></i>Proyek</a>
+        <a href="#aktivitas"><i></i>Aktivitas</a>
+      </nav>
+      <a class="btn pink kecil" href="index.html">← Portofolio</a>
+    </aside>
+
+    <!-- KONTEN -->
+    <main class="utama">
+
+      <section id="ringkasan" class="utama" style="padding:0">
+        <div class="dash-kepala card c-pink" data-blur>
+          <div>
+            <h1 id="sapa" data-scramble="Selamat datang, Yuko!">Selamat datang, Yuko!</h1>
+            <p id="tanggal">Dashboard</p>
+          </div>
+          <a class="btn putih" href="index.html#kontak">Hubungi saya</a>
+        </div>
+
+        <div class="stat-grid" style="margin:0">
+          <div class="stat card c-yellow" data-blur>
+            <div class="angka" data-count="42"><sup>+</sup></div><div class="label">Total proyek</div>
+          </div>
+          <div class="stat card c-mint" data-blur style="--d:120ms">
+            <div class="angka" data-count="1280"><sup>↑</sup></div><div class="label">Commit tahun ini</div>
+          </div>
+          <div class="stat card c-blue" data-blur style="--d:240ms">
+            <div class="angka" data-count="864"><sup>jam</sup></div><div class="label">Waktu ngoding</div>
+          </div>
+          <div class="stat card c-violet" data-blur style="--d:360ms">
+            <div class="angka" data-count="7"><sup>aktif</sup></div><div class="label">Klien berjalan</div>
+          </div>
+        </div>
+
+        <div class="g-2">
+          <div class="panel card" data-blur>
+            <div class="panel-kepala">
+              <div><h2>Aktivitas commit</h2><p class="ket">Klik tombol untuk ganti rentang waktu.</p></div>
+              <div class="seg" role="group" aria-label="Rentang waktu">
+                <button type="button" data-set="minggu" aria-pressed="true">Minggu</button>
+                <button type="button" data-set="bulan" aria-pressed="false">Bulan</button>
+                <button type="button" data-set="tahun" aria-pressed="false">Tahun</button>
+              </div>
+            </div>
+            <div class="chart" id="grafik" role="img" aria-label="Grafik batang aktivitas commit"></div>
+            <div class="sumbu" id="sumbu"></div>
+          </div>
+
+          <div class="panel card c-sky" data-blur style="--d:150ms" id="bahasa">
+            <h2>Komposisi bahasa</h2>
+            <p class="ket">Persentase kode yang saya tulis.</p>
+            <div class="donut-wrap">
+              <div class="donut" data-reveal><div class="donut-teks"><div>5<small>bahasa</small></div></div></div>
+              <ul class="legenda">
+                <li><i style="--c:#ffe033"></i>JavaScript<b data-count="32"><sup>%</sup></b></li>
+                <li><i style="--c:#4ea8ff"></i>CSS<b data-count="23"><sup>%</sup></b></li>
+                <li><i style="--c:#ff7a3d"></i>HTML<b data-count="17"><sup>%</sup></b></li>
+                <li><i style="--c:#5b8cff"></i>TypeScript<b data-count="14"><sup>%</sup></b></li>
+                <li><i style="--c:#ff6b9d"></i>Python<b data-count="14"><sup>%</sup></b></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="panel card" data-blur>
+        <h2>Tingkat penguasaan</h2>
+        <p class="ket">Seberapa nyaman saya dengan tiap bahasa.</p>
+        <div style="display:grid;gap:1rem">
+          <div class="progres-wrap"><span class="lang sm l-js">JS</span><div class="bar" style="--c:#ffe033"><i data-bar="90"></i></div><b data-count="90"><sup>%</sup></b></div>
+          <div class="progres-wrap"><span class="lang sm l-css">CSS</span><div class="bar" style="--c:#4ea8ff"><i data-bar="92"></i></div><b data-count="92"><sup>%</sup></b></div>
+          <div class="progres-wrap"><span class="lang sm l-py">PY</span><div class="bar" style="--c:#4f8cff"><i data-bar="78"></i></div><b data-count="78"><sup>%</sup></b></div>
+          <div class="progres-wrap"><span class="lang sm l-ts">TS</span><div class="bar" style="--c:#5b8cff"><i data-bar="80"></i></div><b data-count="80"><sup>%</sup></b></div>
+          <div class="progres-wrap"><span class="lang sm l-sql">SQL</span><div class="bar" style="--c:#ff8fbf"><i data-bar="70"></i></div><b data-count="70"><sup>%</sup></b></div>
+        </div>
+      </section>
+
+      <section id="proyek" class="panel card c-mint" data-blur>
+        <h2>Proyek berjalan</h2>
+        <p class="ket">Status terbaru dari proyek yang sedang dikerjakan.</p>
+        <div class="baris">
+          <span class="nama">Toko Kopi Lokal</span>
+          <ul class="tag"><li>Next.js</li><li>Stripe</li></ul>
+          <div class="progres-wrap"><div class="bar" style="--c:#6fe36f"><i data-bar="100"></i></div><b>100%</b></div>
+          <span class="status s-selesai">Selesai</span>
+        </div>
+        <div class="baris">
+          <span class="nama">Bot Rekap Keuangan</span>
+          <ul class="tag"><li>Python</li><li>Telegram</li></ul>
+          <div class="progres-wrap"><div class="bar" style="--c:#ffe033"><i data-bar="72"></i></div><b>72%</b></div>
+          <span class="status s-jalan">Berjalan</span>
+        </div>
+        <div class="baris">
+          <span class="nama">Dashboard Kelas</span>
+          <ul class="tag"><li>TypeScript</li><li>React</li></ul>
+          <div class="progres-wrap"><div class="bar" style="--c:#a98bff"><i data-bar="90"></i></div><b>90%</b></div>
+          <span class="status s-review">Review</span>
+        </div>
+        <div class="baris" style="margin-bottom:0">
+          <span class="nama">Pustaka Animasi CSS</span>
+          <ul class="tag"><li>CSS</li><li>JS</li></ul>
+          <div class="progres-wrap"><div class="bar" style="--c:#ffe033"><i data-bar="45"></i></div><b>45%</b></div>
+          <span class="status s-jalan">Berjalan</span>
+        </div>
+      </section>
+
+      <section id="aktivitas" class="utama" style="padding:0">
+        <div class="panel card" data-blur>
+          <h2>Kontribusi kode</h2>
+          <p class="ket">Setiap kotak adalah satu hari. Makin hijau, makin banyak commit.</p>
+          <div class="heat" id="heat" data-reveal aria-label="Peta panas kontribusi"></div>
+          <div class="skala">Sedikit
+            <i style="background:#fff"></i><i style="background:#c8ffe6"></i><i style="background:#8ff5c4"></i><i style="background:#4be39a"></i><i style="background:#17c964"></i>
+            Banyak</div>
+        </div>
+
+        <div class="g-2" style="grid-template-columns:1fr">
+          <div class="g-2">
+            <div class="panel card c-orange" data-blur>
+              <h2>Aktivitas terbaru</h2>
+              <p class="ket">Yang baru saja terjadi.</p>
+              <ul class="feed">
+                <li><span class="titik" style="--c:var(--mint)"></span><div>Merge pull request #42<small>Toko Kopi Lokal · 2 jam lalu</small></div></li>
+                <li><span class="titik" style="--c:var(--yellow)"></span><div>Push 5 commit ke <code>main</code><small>Bot Rekap Keuangan · kemarin</small></div></li>
+                <li><span class="titik" style="--c:var(--violet)"></span><div>Review kode dari klien<small>Dashboard Kelas · 2 hari lalu</small></div></li>
+                <li><span class="titik" style="--c:var(--pink)"></span><div>Rilis versi 1.3 pustaka CSS<small>Pustaka Animasi · 4 hari lalu</small></div></li>
+              </ul>
+            </div>
+
+            <div class="panel card c-violet" data-blur style="--d:150ms">
+              <h2>Daftar tugas</h2>
+              <p class="ket">Centang kalau sudah beres.</p>
+              <ul class="todo">
+                <li><label><input type="checkbox" checked><span>Deploy versi baru toko kopi</span></label></li>
+                <li><label><input type="checkbox"><span>Balas revisi klien dashboard</span></label></li>
+                <li><label><input type="checkbox"><span>Tulis dokumentasi API</span></label></li>
+                <li><label><input type="checkbox"><span>Update portofolio</span></label></li>
+              </ul>
+              <div class="todo-info" id="todo-info">0 / 4 selesai</div>
+            </div>
+          </div>
+        </div>
+
+        <p style="text-align:center;font-weight:800;opacity:.7">Semua angka di dashboard ini adalah data contoh. Ganti dengan data aslimu.</p>
+      </section>
+
+    </main>
+  </div>
+</div>
+
+<footer>© 2026 Yuko Engineers · dibuat dengan JavaScript &amp; CSS</footer>
+<script src="intro.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

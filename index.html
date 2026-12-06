@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yuko Engineers – Web Developer</title>
+<meta name="description" content="Portofolio Yuko Engineers, web developer yang membangun situs dan aplikasi web yang cepat, rapi, dan seru dipakai.">
+<script>document.documentElement.classList.add('js');try{if(sessionStorage.getItem('yuko-lagu')===null){document.documentElement.classList.add('intro-aktif');window.__introAktif=true;}}catch(e){document.documentElement.classList.add('intro-aktif');window.__introAktif=true;}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Nunito:wght@600;700;800&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="progress" aria-hidden="true"></div>
+
+<header class="nav">
+  <div class="wrap">
+    <div class="topbar card">
+      <a class="logo" href="#atas"><span class="lang">Y</span><span class="nm">Yuko Engineers</span></a>
+      <nav class="menu" aria-label="Navigasi utama">
+        <a class="tautan" href="#tentang">Tentang</a>
+        <a class="tautan" href="#keahlian">Skill</a>
+        <a class="tautan" href="#proyek">Proyek</a>
+        <a class="tautan" href="#kontak">Kontak</a>
+        <a class="btn kecil pink" href="dashboard.html">Dashboard</a>
+      </nav>
+    </div>
+  </div>
+</header>
+
+<main id="atas">
+  <div class="wrap">
+
+    <!-- HERO -->
+    <div class="hero">
+      <div>
+        <div class="lencana" data-blur>Terbuka untuk proyek baru</div>
+        <h1>
+          <span data-blur style="--d:100ms">Halo, saya</span>
+          <span class="warna" data-blur style="--d:250ms">Yuko</span>
+          <span class="warna pink" data-blur style="--d:400ms">Engineers</span>
+        </h1>
+        <p class="peran" data-blur style="--d:550ms"><span class="aw">&gt;&nbsp;</span><span id="peran">Web Developer</span></p>
+        <p class="ringkas" data-blur style="--d:700ms">Saya membangun situs dan aplikasi web yang cepat, rapi, dan seru dipakai. Dari ide mentah sampai siap rilis.</p>
+        <div class="aksi" data-blur style="--d:850ms">
+          <a class="btn" href="#proyek">Lihat proyek</a>
+          <a class="btn mint" href="#kontak">Hubungi saya</a>
+          <a class="btn pink" href="dashboard.html">Buka dashboard</a>
+        </div>
+      </div>
+
+      <div class="panggung" data-blur style="--d:350ms">
+        <figure class="foto card">
+          <img src="images/yuko.jpg" alt="Foto Yuko Engineers, hitam putih dengan kaus bertuliskan YUKO ENGINEER" width="800" height="800">
+          <span class="stiker">Developer!</span>
+        </figure>
+        <span class="lang l-js melayang a">JS</span>
+        <span class="lang l-css melayang b">CSS</span>
+        <span class="lang l-py melayang c">PY</span>
+        <span class="lang l-ts melayang d">TS</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- MARQUEE BAHASA -->
+  <div class="marquee" aria-label="Bahasa dan teknologi yang dikuasai">
+    <div class="jalur">
+      <div class="grup">
+        <span class="item"><span class="lang sm l-js">JS</span>JavaScript</span>
+        <span class="item"><span class="lang sm l-css">CSS</span>CSS</span>
+        <span class="item"><span class="lang sm l-html">H</span>HTML</span>
+        <span class="item"><span class="lang sm l-py">PY</span>Python</span>
+        <span class="item"><span class="lang sm l-ts">TS</span>TypeScript</span>
+        <span class="item"><span class="lang sm l-react">R</span>React</span>
+        <span class="item"><span class="lang sm l-node">N</span>Node.js</span>
+        <span class="item"><span class="lang sm l-sql">SQL</span>SQL</span>
+        <span class="item"><span class="lang sm l-php">PHP</span>PHP</span>
+        <span class="item"><span class="lang sm l-git">G</span>Git</span>
+      </div>
+      <div class="grup" aria-hidden="true">
+        <span class="item"><span class="lang sm l-js">JS</span>JavaScript</span>
+        <span class="item"><span class="lang sm l-css">CSS</span>CSS</span>
+        <span class="item"><span class="lang sm l-html">H</span>HTML</span>
+        <span class="item"><span class="lang sm l-py">PY</span>Python</span>
+        <span class="item"><span class="lang sm l-ts">TS</span>TypeScript</span>
+        <span class="item"><span class="lang sm l-react">R</span>React</span>
+        <span class="item"><span class="lang sm l-node">N</span>Node.js</span>
+        <span class="item"><span class="lang sm l-sql">SQL</span>SQL</span>
+        <span class="item"><span class="lang sm l-php">PHP</span>PHP</span>
+        <span class="item"><span class="lang sm l-git">G</span>Git</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="wrap">
+
+    <!-- STATISTIK (count-up) -->
+    <div class="stat-grid">
+      <div class="stat card c-yellow" data-blur>
+        <div class="angka" data-count="6"><sup>+</sup></div><div class="label">Tahun pengalaman</div>
+      </div>
+      <div class="stat card c-pink" data-blur style="--d:120ms">
+        <div class="angka" data-count="40"><sup>+</sup></div><div class="label">Proyek selesai</div>
+      </div>
+      <div class="stat card c-mint" data-blur style="--d:240ms">
+        <div class="angka" data-count="10"><sup>+</sup></div><div class="label">Bahasa &amp; tools</div>
+      </div>
+      <div class="stat card c-violet" data-blur style="--d:360ms">
+        <div class="angka" data-count="25"><sup>+</sup></div><div class="label">Klien puas</div>
+      </div>
+    </div>
+
+    <!-- TENTANG -->
+    <section id="tentang">
+      <h2 class="judul" data-scramble="Tentang Yuko Engineers">Tentang Yuko Engineers</h2>
+      <p class="sub" data-blur>Developer yang suka mengubah ide jadi sesuatu yang bisa langsung dicoba.</p>
+      <div class="tentang">
+        <div class="panggung" data-blur>
+          <figure class="foto miring-kiri card">
+            <img src="images/yuko.jpg" alt="Yuko Engineers dalam pose menoleh ke samping" width="800" height="800" style="object-position: 50% 20%">
+            <span class="stiker">Since 2020</span>
+          </figure>
+        </div>
+        <div class="isi card c-sky" data-blur style="--d:150ms">
+          <p><b>Yuko Engineers</b> adalah web developer yang fokus pada antarmuka yang halus, kode yang rapi, dan produk yang benar-benar dipakai orang.</p>
+          <p>Saya mengerjakan landing page, dashboard, sampai aplikasi web lengkap dengan backend sendiri. Bahasa utama saya JavaScript dan Python, ditemani CSS yang suka bereksperimen.</p>
+          <ul class="fakta">
+            <li><b>Peran</b><span>Web Developer (frontend &amp; backend)</span></li>
+            <li><b>Bahasa utama</b><span>JavaScript, CSS, Python</span></li>
+            <li><b>Prinsip</b><span>Cepat dimuat, jelas dipakai, rapi dibaca</span></li>
+            <li><b>Status</b><span>Terbuka untuk proyek &amp; kolaborasi</span></li>
+          </ul>
+          <div class="aksi">
+            <a class="btn kecil mint" href="#kontak">Ayo ngobrol</a>
+            <a class="btn kecil pink" href="dashboard.html">Lihat dashboard</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- KEAHLIAN -->
+    <section id="keahlian">
+      <h2 class="judul pink" data-scramble="Bahasa &amp; skill">Bahasa &amp; skill</h2>
+      <p class="sub" data-blur>Bahasa pemrograman dan alat yang saya pakai setiap hari.</p>
+      <div class="skill-grid">
+        <div class="skill card" data-blur style="--c:#ffe033">
+          <div class="kepala"><span class="lang l-js">JS</span><div><h3>JavaScript</h3><small>Bahasa utama</small></div></div>
+          <div class="bar"><i data-bar="90"></i></div>
+        </div>
+        <div class="skill card" data-blur style="--d:80ms;--c:#4ea8ff">
+          <div class="kepala"><span class="lang l-css">CSS</span><div><h3>CSS</h3><small>Animasi &amp; layout</small></div></div>
+          <div class="bar"><i data-bar="92"></i></div>
+        </div>
+        <div class="skill card" data-blur style="--d:160ms;--c:#ff7a3d">
+          <div class="kepala"><span class="lang l-html">H</span><div><h3>HTML</h3><small>Semantik &amp; aksesibel</small></div></div>
+          <div class="bar"><i data-bar="95"></i></div>
+        </div>
+        <div class="skill card" data-blur style="--c:#4f8cff">
+          <div class="kepala"><span class="lang l-py">PY</span><div><h3>Python</h3><small>Otomasi &amp; backend</small></div></div>
+          <div class="bar"><i data-bar="78"></i></div>
+        </div>
+        <div class="skill card" data-blur style="--d:80ms;--c:#5b8cff">
+          <div class="kepala"><span class="lang l-ts">TS</span><div><h3>TypeScript</h3><small>Kode lebih aman</small></div></div>
+          <div class="bar"><i data-bar="80"></i></div>
+        </div>
+        <div class="skill card" data-blur style="--d:160ms;--c:#7de6ff">
+          <div class="kepala"><span class="lang l-react">R</span><div><h3>React</h3><small>Next.js &amp; komponen</small></div></div>
+          <div class="bar"><i data-bar="85"></i></div>
+        </div>
+        <div class="skill card" data-blur style="--c:#6fe36f">
+          <div class="kepala"><span class="lang l-node">N</span><div><h3>Node.js</h3><small>API &amp; server</small></div></div>
+          <div class="bar"><i data-bar="76"></i></div>
+        </div>
+        <div class="skill card" data-blur style="--d:80ms;--c:#ff8fbf">
+          <div class="kepala"><span class="lang l-sql">SQL</span><div><h3>SQL</h3><small>PostgreSQL &amp; MySQL</small></div></div>
+          <div class="bar"><i data-bar="70"></i></div>
+        </div>
+        <div class="skill card" data-blur style="--d:160ms;--c:#ff6b4d">
+          <div class="kepala"><span class="lang l-git">G</span><div><h3>Git</h3><small>Alur kerja tim</small></div></div>
+          <div class="bar"><i data-bar="88"></i></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROYEK -->
+    <section id="proyek">
+      <h2 class="judul mint" data-scramble="Proyek pilihan">Proyek pilihan</h2>
+      <p class="sub" data-blur>Beberapa hasil kerja yang paling saya banggakan.</p>
+      <div class="proyek-grid">
+        <article class="proyek card c-yellow" data-blur>
+          <div class="thumb c-pink"><span class="lang l-react">R</span></div>
+          <div class="isi">
+            <h3>Toko Kopi Lokal</h3>
+            <p>E-commerce roastery kecil dengan langganan bulanan. Waktu muat turun dari 6 detik jadi di bawah 2 detik.</p>
+            <ul class="tag"><li>Next.js</li><li>Stripe</li><li>PostgreSQL</li></ul>
+            <a class="btn kecil putih" href="#">Lihat proyek</a>
+          </div>
+        </article>
+        <article class="proyek card c-mint" data-blur style="--d:140ms">
+          <div class="thumb c-yellow"><span class="lang l-py">PY</span></div>
+          <div class="isi">
+            <h3>Bot Rekap Keuangan</h3>
+            <p>Skrip Python yang merangkum pengeluaran harian dan mengirim laporan mingguan otomatis.</p>
+            <ul class="tag"><li>Python</li><li>Pandas</li><li>Telegram Bot</li></ul>
+            <a class="btn kecil putih" href="#">Lihat proyek</a>
+          </div>
+        </article>
+        <article class="proyek card c-blue" data-blur>
+          <div class="thumb c-mint"><span class="lang l-ts">TS</span></div>
+          <div class="isi">
+            <h3>Dashboard Kelas Online</h3>
+            <p>Redesain dashboard belajar: tugas berikutnya, progres, dan jadwal sesi live dalam satu layar.</p>
+            <ul class="tag"><li>TypeScript</li><li>React</li><li>Figma</li></ul>
+            <a class="btn kecil putih" href="#">Lihat proyek</a>
+          </div>
+        </article>
+        <article class="proyek card c-violet" data-blur style="--d:140ms">
+          <div class="thumb c-orange"><span class="lang l-css">CSS</span></div>
+          <div class="isi">
+            <h3>Pustaka Animasi CSS</h3>
+            <p>Kumpulan efek animasi murni CSS yang ringan dan mudah disalin ke proyek apa pun.</p>
+            <ul class="tag"><li>CSS</li><li>HTML</li><li>JavaScript</li></ul>
+            <a class="btn kecil putih" href="#">Lihat proyek</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- KONTAK -->
+    <section id="kontak">
+      <h2 class="judul violet" data-scramble="Temui saya">Temui saya</h2>
+      <p class="sub" data-blur>Pilih platform yang paling nyaman buat kamu.</p>
+      <div class="sosial-grid">
+        <a class="sosial card c-pink" href="https://tiktok.com/yukonieh" target="_blank" rel="noopener" data-blur>
+          <span class="ikon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3v11.2a3.6 3.6 0 1 1-3.6-3.6"/><path d="M14 3c.3 2.4 1.9 4.2 4.4 4.4"/></svg></span>
+          <span><b>TikTok</b><span>@yukonieh</span></span>
+        </a>
+        <a class="sosial card c-blue" href="https://t.me/Yuko_Reals01" target="_blank" rel="noopener" data-blur style="--d:100ms">
+          <span class="ikon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 4 3 11l6 2.3L11 20l3.2-4.3L19 19.5z"/><path d="m9 13.3 8-6"/></svg></span>
+          <span><b>Telegram</b><span>@Yuko_Reals01</span></span>
+        </a>
+        <a class="sosial card c-mint" href="https://wa.me/62895622886046" target="_blank" rel="noopener" data-blur style="--d:200ms">
+          <span class="ikon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.7 13.6L3 21l4.5-1.2A9 9 0 1 0 12 3z"/><path d="M9 8.5c0 3.5 3 6.5 6.5 6.5l1-1.5-2-1-1 .8c-1-.4-2-1.4-2.4-2.4l.8-1-1-2z"/></svg></span>
+          <span><b>WhatsApp</b><span>+62 895 6228 86046</span></span>
+        </a>
+        <a class="sosial card c-violet" href="https://github.com/" target="_blank" rel="noopener" data-blur style="--d:300ms">
+          <span class="ikon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="5" r="2.3"/><circle cx="6" cy="19" r="2.3"/><circle cx="18" cy="9" r="2.3"/><path d="M6 7.3v9.4M18 11.3c0 4.2-12 1.5-12 5.4"/></svg></span>
+          <span><b>GitHub</b><span>Lihat repositori</span></span>
+        </a>
+      </div>
+
+      <div class="cta card c-yellow" data-blur>
+        <h2 data-scramble="Ayo bikin sesuatu!">Ayo bikin sesuatu!</h2>
+        <p>Punya proyek atau ide? Kirim pesan, biasanya saya balas dalam sehari.</p>
+        <div class="aksi">
+          <a class="btn mint" href="https://wa.me/62895622886046" target="_blank" rel="noopener">Chat WhatsApp</a>
+          <a class="btn blue" href="https://t.me/Yuko_Reals01" target="_blank" rel="noopener">Chat Telegram</a>
+          <a class="btn pink" href="dashboard.html">Buka dashboard</a>
+        </div>
+      </div>
+    </section>
+
+  </div>
+</main>
+
+<footer>© 2026 Yuko Engineers · dibuat dengan JavaScript &amp; CSS</footer>
+
+<script src="intro.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
